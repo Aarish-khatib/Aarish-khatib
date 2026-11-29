@@ -14,9 +14,17 @@ My focus is straightforward: **build something real, test it, document it, and k
 | **[RepoPulse](https://github.com/Aarish-khatib/Repopulse)** | An offline TypeScript CLI that inspects a Git checkout and reports example paths for documentation, licensing, tests and GitHub Actions workflows. | [CLI tests passing at first release](https://github.com/Aarish-khatib/Repopulse/actions/runs/45462194856) |
 | **[Json Guard](https://github.com/Aarish-khatib/Json-guard)** | A TypeScript CLI that checks local JSON against a schema and reports changed paths between configuration snapshots. | [Tests pass on Windows and Ubuntu](https://github.com/Aarish-khatib/Json-guard/actions/runs/45466755814) |
 | **[Offline Notes](https://github.com/Aarish-khatib/Offline-notes)** | A browser notebook with local IndexedDB storage, search, offline reopening and JSON backups. | [Unit and browser CI passed](https://github.com/Aarish-khatib/Offline-notes/actions/runs/45470896419) |
-| **[Limitless AI](https://github.com/Aarish-khatib/AI)** | A local-first AI and media workspace exploring provider integrations, creative tooling, and editable artifacts. | Active development; individual features under verification |
+| **[Limitless AI](https://github.com/Aarish-khatib/Limitless-AI)** | A local-first AI and media workspace exploring provider integrations, creative tooling, and editable artifacts. | Active development; individual features under verification |
 | **[Universe](https://github.com/Aarish-khatib/Universe)** | A modular 3D exploration of space, scale, and scientific uncertainty using TypeScript and Three.js. | Work in progress |
 | **[Portfolio website](https://github.com/Aarish-khatib/My-portfolio-and-Website-shop-1)** | A Next.js portfolio and website-product experiment with project showcases and interactive interfaces. | Active development |
+
+### More projects
+
+**Home servers:** [HomeOS](https://github.com/Aarish-khatib/HomeOS) is the Go control plane for a self-hosted server; [Hearthside](https://github.com/Aarish-khatib/Hearthside) is its separate Minecraft server-runner project. Both are active source projects, and deployment qualification remains in progress.
+
+**Local tools:** [Toolbox](https://github.com/Aarish-khatib/Toolbox) bundles six utilities. Standalone projects include [FileTidy](https://github.com/Aarish-khatib/FileTidy), [NoteIndex](https://github.com/Aarish-khatib/NoteIndex), [Project Dashboard](https://github.com/Aarish-khatib/ProjectDashboard), [SnapBackup](https://github.com/Aarish-khatib/SnapBackup), and [TripDesk](https://github.com/Aarish-khatib/TripDesk).
+
+**Media and creative projects:** [Clipper Automation](https://github.com/Aarish-khatib/clipper-automation), [VidSlice](https://github.com/Aarish-khatib/VidSlice), [The Hollow Crown](https://github.com/Aarish-khatib/The-Hollow-Crown), and [UI/UX redesign prototypes](https://github.com/Aarish-khatib/UIUX-Redesigns).
 
 ### What I'm exploring
 
@@ -36,6 +44,6 @@ I use AI-assisted development tools while learning, reviewing implementations, a
 
 ---
 
-**Explore my work:** [Repositories](https://github.com/Aarish-khatib?tab=repositories) · [QuestPop](https://github.com/Aarish-khatib/Questpop) · [Universe](https://github.com/Aarish-khatib/Universe) · [Limitless AI](https://github.com/Aarish-khatib/AI)
+**Explore my work:** [Repositories](https://github.com/Aarish-khatib?tab=repositories) · [QuestPop](https://github.com/Aarish-khatib/Questpop) · [Universe](https://github.com/Aarish-khatib/Universe) · [Limitless AI](https://github.com/Aarish-khatib/Limitless-AI)
 
 *This profile is an evolving snapshot of real projects and learning—not a list of unverified achievements.*
