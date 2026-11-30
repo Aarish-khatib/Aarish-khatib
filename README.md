@@ -2,7 +2,7 @@
 
 **Student developer · AI systems · Web applications · Creative technology**
 
-[Visit my portfolio](https://my-portfolio-and-website-shop-kh.vercel.app/)
+[Visit my portfolio](https://aarish-khatib.vercel.app/)
 
 I build and experiment with software that makes complex ideas more useful: AI-powered workspaces, productivity tools, automation, and interactive visualizations. I'm interested in how good interfaces, reliable systems, and thoughtful engineering fit together.
 
@@ -18,7 +18,7 @@ My focus is straightforward: **build something real, test it, document it, and k
 | **[Offline Notes](https://github.com/Aarish-khatib/Offline-notes)** | A browser notebook with local IndexedDB storage, search, offline reopening and JSON backups. | [Unit and browser CI passed](https://github.com/Aarish-khatib/Offline-notes/actions/runs/45470896419) |
 | **[Limitless AI](https://github.com/Aarish-khatib/Limitless-AI)** | A local-first AI and media workspace exploring provider integrations, creative tooling, and editable artifacts. | Active development; individual features under verification |
 | **[Universe](https://github.com/Aarish-khatib/Universe)** | A modular 3D exploration of space, scale, and scientific uncertainty using TypeScript and Three.js. | Work in progress |
-| **Portfolio website** | A personal site with an About section and selected software projects. | [Live site](https://my-portfolio-and-website-shop-kh.vercel.app/) |
+| **[Portfolio website](https://github.com/Aarish-khatib/aarish-portfolio)** | A personal site with an About section and selected software projects. | [Live site](https://aarish-khatib.vercel.app/) |
 
 ### More projects
 
